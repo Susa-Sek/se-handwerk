@@ -4,7 +4,7 @@ import { useEffect } from 'react';
 // canonical + Open-Graph tags and injects JSON-LD structured data. On route
 // change the previous values are restored, so pages without useSeo (Home)
 // keep the defaults from index.html.
-const SITE = 'https://tusabau.de';
+const SITE = 'https://www.tusabau.de';
 
 function upsertMeta(key: string, keyName: 'name' | 'property', content: string) {
   let el = document.head.querySelector<HTMLMetaElement>(`meta[${keyName}="${key}"]`);

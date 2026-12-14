@@ -4,7 +4,7 @@ import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { ablauf, bewertung, blogPosts, blogThemen, einsatzOrte, leistungen, leistungenDetail, leistungFaqGemeinsam, glossar, alleWissensFragen, regionen, seitenSeo, vorteile, zielgruppen } from './src/content.js'
 
-const SITE = 'https://tusabau.de'
+const SITE = 'https://www.tusabau.de'
 const esc = (s: string) =>
   s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 
