@@ -8,7 +8,8 @@ const mono = "'IBM Plex Mono',monospace";
 // activation link to this address — it must be clicked once before mails arrive.
 // Optional later: swap for the hashed endpoint FormSubmit generates
 // (https://formsubmit.co/ajax/<hash>) to keep the address out of the page source.
-const FORMSUBMIT_URL = 'https://formsubmit.co/ajax/kontakt@tusabau.de';
+// Uebergangsweise an das bestehende, bei FormSubmit aktivierte Postfach, bis kontakt@tusabau.de angelegt ist.
+const FORMSUBMIT_URL = 'https://formsubmit.co/ajax/kontakt@sehandwerk.de';
 
 const labelText: React.CSSProperties = {
   fontFamily: mono,
