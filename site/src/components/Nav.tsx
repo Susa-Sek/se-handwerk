@@ -53,9 +53,9 @@ export default function Nav() {
           style={{ display: 'flex', alignItems: 'center', gap: 14, color: '#F5F2EC' }}
         >
           <picture>
-            <source srcSet="/images/logo-white.webp" type="image/webp" />
+            <source srcSet="/images/tusabau-logo-white.webp" type="image/webp" />
             <img
-              src="/images/logo-white.png"
+              src="/images/tusabau-logo-white.png"
               alt="Tusa Bau – Startseite"
               width={480}
               height={120}
