@@ -1,6 +1,8 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
+    { "source": "/", "has": [{ "type": "host", "value": "sehandwerk.de" }], "destination": "https://www.tusabau.de/?von=se", "permanent": true },
+    { "source": "/", "has": [{ "type": "host", "value": "www.sehandwerk.de" }], "destination": "https://www.tusabau.de/?von=se", "permanent": true },
     { "source": "/:path*", "has": [{ "type": "host", "value": "sehandwerk.de" }], "destination": "https://www.tusabau.de/:path*?von=se", "permanent": true },
     { "source": "/:path*", "has": [{ "type": "host", "value": "www.sehandwerk.de" }], "destination": "https://www.tusabau.de/:path*?von=se", "permanent": true },
     { "source": "/index.html", "destination": "/", "permanent": true },
