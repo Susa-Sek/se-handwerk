@@ -57,7 +57,7 @@ export default function Preloader() {
     <div className={`preloader${done ? ' done' : ''}`} aria-hidden>
       <div>
         <div style={{ fontFamily: mono, fontSize: 11, letterSpacing: '0.14em', color: 'rgba(245,242,236,0.5)', marginBottom: 10 }}>
-          SE HANDWERK — AUFMASS LÄUFT
+          TUSA BAU — AUFMASS LÄUFT
         </div>
         <div style={{ fontFamily: bricolage, fontWeight: 800, fontSize: 'clamp(64px,12vw,150px)', lineHeight: 0.9, color: '#F5F2EC', letterSpacing: '-0.04em' }}>
           {pct}

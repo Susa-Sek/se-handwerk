@@ -45,7 +45,7 @@ export default function UeberUns() {
             }}
           >
             <Reveal as="p" delay={120} style={{ fontSize: 18, lineHeight: 1.7, color: 'var(--t-sub)' }}>
-              SE Handwerk entstand aus einer einfachen Beobachtung: Auf dem Bau gibt es genug gute
+              Tusa Bau entstand aus einer einfachen Beobachtung: Auf dem Bau gibt es genug gute
               Handwerker. Was fehlt, ist jemand, der sie zusammenhält.
             </Reveal>
             <Reveal delay={200}>

@@ -42,7 +42,7 @@ export default function LeistungDetail() {
           areaServed: einsatzOrte.map((r) => ({ '@type': 'City', name: r })),
           provider: {
             '@type': 'LocalBusiness',
-            name: 'SE Handwerk',
+            name: 'Tusa Bau',
             url: SEO_SITE,
             areaServed: 'Raum Heilbronn',
             telephone: '+49 173 4536225',
@@ -70,7 +70,7 @@ export default function LeistungDetail() {
     : undefined;
 
   useSeo({
-    title: data?.metaTitle ?? 'Leistungen | SE Handwerk',
+    title: data?.metaTitle ?? 'Leistungen | Tusa Bau',
     description: data?.metaDescription ?? '',
     path,
     jsonLd,
@@ -147,7 +147,7 @@ export default function LeistungDetail() {
               AUF EINEN BLICK
             </div>
             <p style={{ fontSize: 17.5, lineHeight: 1.6, color: 'var(--t-ink)', marginBottom: 18, maxWidth: 720 }}>
-              SE Handwerk übernimmt <strong>{data.keyword}</strong> im Raum Heilbronn — alles aus einer Hand,
+              Tusa Bau übernimmt <strong>{data.keyword}</strong> im Raum Heilbronn — alles aus einer Hand,
               ein Ansprechpartner, verbindlicher Festpreis, Rückmeldung innerhalb von 24 Stunden.
             </p>
             <dl style={{ display: 'grid', gridTemplateColumns: 'auto 1fr', gap: '8px 18px', margin: 0, fontSize: 14.5, lineHeight: 1.5 }}>

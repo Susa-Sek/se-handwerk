@@ -231,7 +231,7 @@ export const leistungenDetail: LeistungDetail[] = [
     code: '01',
     navTitle: 'Komplettsanierung',
     keyword: 'Komplettsanierung',
-    metaTitle: 'Komplettsanierung Heilbronn – aus einer Hand | SE Handwerk',
+    metaTitle: 'Komplettsanierung Heilbronn – aus einer Hand | Tusa Bau',
     metaDescription:
       'Komplettsanierung im Raum Heilbronn: Wohnung, Haus oder Gewerbe – alle Gewerke aus einer Hand, ein Ansprechpartner, Festpreis. Jetzt unverbindlich anfragen.',
     h1: 'Komplettsanierung im Raum Heilbronn',
@@ -257,7 +257,7 @@ export const leistungenDetail: LeistungDetail[] = [
     code: '02',
     navTitle: 'Bodenarbeiten',
     keyword: 'Boden verlegen',
-    metaTitle: 'Bodenleger Heilbronn – Vinyl, Laminat & Parkett | SE Handwerk',
+    metaTitle: 'Bodenleger Heilbronn – Vinyl, Laminat & Parkett | Tusa Bau',
     metaDescription:
       'Boden verlegen im Raum Heilbronn: Vinyl, Laminat, Parkett & Fliesen inklusive Untergrundvorbereitung, Trittschall und Sockelleisten. Jetzt anfragen.',
     h1: 'Bodenleger im Raum Heilbronn',
@@ -283,7 +283,7 @@ export const leistungenDetail: LeistungDetail[] = [
     code: '03',
     navTitle: 'Wand & Decke',
     keyword: 'Trockenbau & Malerarbeiten',
-    metaTitle: 'Trockenbau & Malerarbeiten Heilbronn | SE Handwerk',
+    metaTitle: 'Trockenbau & Malerarbeiten Heilbronn | Tusa Bau',
     metaDescription:
       'Trockenbau, Ständerwände, abgehängte Decken, Innenputz und Malerarbeiten im Raum Heilbronn – sauber, planbar, aus einer Hand. Jetzt Angebot anfragen.',
     h1: 'Trockenbau & Malerarbeiten im Raum Heilbronn',
@@ -309,7 +309,7 @@ export const leistungenDetail: LeistungDetail[] = [
     code: '04',
     navTitle: 'Bad & Sanitär',
     keyword: 'Badsanierung',
-    metaTitle: 'Badsanierung Heilbronn – Komplettbad aus einer Hand | SE Handwerk',
+    metaTitle: 'Badsanierung Heilbronn – Komplettbad aus einer Hand | Tusa Bau',
     metaDescription:
       'Badsanierung im Raum Heilbronn: Komplettbad von Rückbau über Fliesen bis Sanitär – alle Gewerke koordiniert, ein Ansprechpartner, Festpreis. Jetzt anfragen.',
     h1: 'Badsanierung im Raum Heilbronn',
@@ -335,7 +335,7 @@ export const leistungenDetail: LeistungDetail[] = [
     code: '05',
     navTitle: 'Einzelgewerke',
     keyword: 'Handwerker für Einzelaufträge',
-    metaTitle: 'Handwerker Heilbronn für Einzelaufträge & Montage | SE Handwerk',
+    metaTitle: 'Handwerker Heilbronn für Einzelaufträge & Montage | Tusa Bau',
     metaDescription:
       'Einzelne Handwerksleistungen im Raum Heilbronn: Maler, Bodenverlegung, Trockenbau, Möbelmontage und Wohnungsübergabe – zuverlässig und planbar.',
     h1: 'Handwerker im Raum Heilbronn für Einzelaufträge',
@@ -390,7 +390,7 @@ export interface BlogPost {
 export const blogPosts: BlogPost[] = [
   {
     slug: 'vinylboden-verlegen-kosten',
-    metaTitle: 'Vinylboden verlegen: Kosten pro m² 2026 | SE Handwerk',
+    metaTitle: 'Vinylboden verlegen: Kosten pro m² 2026 | Tusa Bau',
     metaDescription:
       'Was kostet Vinylboden verlegen pro m²? Preise für Material und Verlegung, Klick-Vinyl vs. vollverklebt, Untergrund, Zusatzkosten und ein Rechenbeispiel für 70 m².',
     title: 'Vinylboden verlegen: Kosten pro m² im Überblick',
@@ -498,7 +498,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'laminat-oder-vinyl',
-    metaTitle: 'Laminat oder Vinyl? Der ehrliche Vergleich 2026 | SE Handwerk',
+    metaTitle: 'Laminat oder Vinyl? Der ehrliche Vergleich 2026 | Tusa Bau',
     metaDescription:
       'Laminat oder Vinyl – was ist besser für Wohnung, Vermietung und Fußbodenheizung? Aufbau, Wasserfestigkeit, Optik, Haltbarkeit und Kosten im ehrlichen Vergleich.',
     title: 'Laminat oder Vinyl? Der ehrliche Vergleich',
@@ -592,7 +592,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'wohnung-sanieren-vor-vermietung',
-    metaTitle: 'Wohnung vor Vermietung sanieren: Kosten & Ablauf | SE Handwerk',
+    metaTitle: 'Wohnung vor Vermietung sanieren: Kosten & Ablauf | Tusa Bau',
     metaDescription:
       'Wohnung vor der Vermietung sanieren und vermietbar machen: richtige Reihenfolge, welche Arbeiten sich lohnen, was Interessenten zuerst sehen, Kosten und Leerstand.',
     title: 'Wohnung sanieren vor der Vermietung: Ablauf & Reihenfolge',
@@ -714,7 +714,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'badsanierung-kosten',
-    metaTitle: 'Badsanierung Kosten: Was ein neues Bad kostet 2026 | SE Handwerk',
+    metaTitle: 'Badsanierung Kosten: Was ein neues Bad kostet 2026 | Tusa Bau',
     metaDescription:
       'Was kostet eine Badsanierung? Richtwerte für kleines und großes Bad, die größten Kostentreiber und wo Sparen sich lohnt – Raum Heilbronn.',
     title: 'Badsanierung Kosten: Was ein neues Bad wirklich kostet',
@@ -785,7 +785,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'trockenbau-kosten',
-    metaTitle: 'Trockenbau Kosten pro m² 2026 | SE Handwerk',
+    metaTitle: 'Trockenbau Kosten pro m² 2026 | Tusa Bau',
     metaDescription:
       'Was kostet Trockenbau pro m²? Preise für Trennwände, Vorwände und abgehängte Decken, was den Preis treibt und wann es sich lohnt.',
     title: 'Trockenbau Kosten pro m²: Wände und Decken im Überblick',
@@ -850,7 +850,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'sanierung-raum-heilbronn',
-    metaTitle: 'Sanierung im Raum Heilbronn: Ablauf & Kosten | SE Handwerk',
+    metaTitle: 'Sanierung im Raum Heilbronn: Ablauf & Kosten | Tusa Bau',
     metaDescription:
       'Sanierung im Raum Heilbronn – von Neckarsulm bis Stuttgart: Ablauf, Kosten, regionale Besonderheiten und warum ein Ansprechpartner vor Ort Zeit und Nerven spart.',
     title: 'Sanierung im Raum Heilbronn: Was Eigentümer wissen sollten',
@@ -910,7 +910,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'generalunternehmer-sanierung',
-    metaTitle: 'Generalunternehmer Sanierung: Vorteile & Kosten | SE Handwerk',
+    metaTitle: 'Generalunternehmer Sanierung: Vorteile & Kosten | Tusa Bau',
     metaDescription:
       'Generalunternehmer für die Sanierung im Raum Heilbronn: alle Gewerke aus einer Hand, ein Ansprechpartner, ein Festpreis. Vorteile, Kosten und wann es sich lohnt.',
     title: 'Generalunternehmer für die Sanierung: Lohnt sich alles aus einer Hand?',
@@ -982,7 +982,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'sanieren-im-sommer',
-    metaTitle: 'Sanieren im Sommer: die Vorteile | SE Handwerk',
+    metaTitle: 'Sanieren im Sommer: die Vorteile | Tusa Bau',
     metaDescription:
       'Sanieren im Sommer: Estrich und Farbe trocknen schneller, durchgehend lüften, kürzere Bauzeit. Warum Sommer und Spätsommer gute Monate für die Renovierung sind.',
     title: 'Sanieren im Sommer: Die unterschätzte beste Jahreszeit',
@@ -1042,7 +1042,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'wohnung-sanieren-mieterwechsel',
-    metaTitle: 'Wohnung beim Mieterwechsel sanieren | SE Handwerk',
+    metaTitle: 'Wohnung beim Mieterwechsel sanieren | Tusa Bau',
     metaDescription:
       'Mieterwechsel im Sommer? Die Leerstandszeit zwischen zwei Mietern optimal für die Sanierung nutzen: Ablauf, was sich lohnt und wie Sie schnell wieder vermieten.',
     title: 'Wohnung beim Mieterwechsel sanieren: Leerstand clever nutzen',
@@ -1114,7 +1114,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'malerkosten-pro-qm',
-    metaTitle: 'Malerkosten pro m²: Wände streichen 2026 | SE Handwerk',
+    metaTitle: 'Malerkosten pro m²: Wände streichen 2026 | Tusa Bau',
     metaDescription:
       'Malerkosten pro m²: Was kostet es, Wände streichen zu lassen? Richtwerte für Streichen, Spachteln und Tapezieren, was den Preis treibt und wo Sie sparen können.',
     title: 'Malerkosten pro m²: Was Wände streichen lassen kostet',
@@ -1185,7 +1185,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'estrich-trocknungszeit',
-    metaTitle: 'Estrich Trocknungszeit: wie lange? | SE Handwerk',
+    metaTitle: 'Estrich Trocknungszeit: wie lange? | Tusa Bau',
     metaDescription:
       'Estrich Trocknungszeit: Wie lange muss Estrich trocknen, bevor der Boden verlegt wird? Faustregeln, Einflussfaktoren und warum nur die gemessene Restfeuchte zählt.',
     title: 'Estrich Trocknungszeit: Wie lange muss Estrich wirklich trocknen?',
@@ -1256,7 +1256,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'barrierefreies-bad-kosten',
-    metaTitle: 'Barrierefreies Bad: Kosten, Umbau & Zuschüsse | SE Handwerk',
+    metaTitle: 'Barrierefreies Bad: Kosten, Umbau & Zuschüsse | Tusa Bau',
     metaDescription:
       'Barrierefreies Bad: Was kostet der Umbau zur bodengleichen Dusche und zum altersgerechten Bad? Richtwerte, Maßnahmen und mögliche Zuschüsse im Überblick.',
     title: 'Barrierefreies Bad: Kosten, Umbau und mögliche Zuschüsse',
@@ -1327,7 +1327,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'kernsanierung-kosten',
-    metaTitle: 'Kernsanierung Kosten pro m² 2026 | SE Handwerk',
+    metaTitle: 'Kernsanierung Kosten pro m² 2026 | Tusa Bau',
     metaDescription:
       'Kernsanierung Kosten: Was kostet eine Vollsanierung pro m²? Richtwerte, was alles dazugehört, die größten Kostentreiber und wie Sie das Budget im Griff behalten.',
     title: 'Kernsanierung Kosten: Was eine Vollsanierung wirklich kostet',
@@ -1399,7 +1399,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'wohnungsuebergabe-checkliste',
-    metaTitle: 'Wohnungsübergabe: Checkliste für Eigentümer 2026 | SE Handwerk',
+    metaTitle: 'Wohnungsübergabe: Checkliste für Eigentümer 2026 | Tusa Bau',
     metaDescription:
       'Wohnungsübergabe-Checkliste für Vermieter: Übergabeprotokoll, Zählerstände, Mängel, Schlüssel, Kaution – was rein muss, plus Herrichten vor der Übergabe.',
     title: 'Wohnungsübergabe: die Checkliste für Eigentümer',
@@ -1506,7 +1506,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'fliesen-verlegen-kosten',
-    metaTitle: 'Fliesen verlegen: Kosten pro m² 2026 | SE Handwerk',
+    metaTitle: 'Fliesen verlegen: Kosten pro m² 2026 | Tusa Bau',
     metaDescription:
       'Was kostet Fliesen verlegen pro m²? Preise für Material und Arbeit, Aufpreis für Format & Verlegemuster, Abdichtung im Bad – Raum Heilbronn.',
     title: 'Fliesen verlegen: Kosten pro m² im Überblick',
@@ -1613,7 +1613,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'geerbte-immobilie-sanieren',
-    metaTitle: 'Geerbte Immobilie sanieren: Schritt für Schritt | SE Handwerk',
+    metaTitle: 'Geerbte Immobilie sanieren: Schritt für Schritt | Tusa Bau',
     metaDescription:
       'Immobilie geerbt und sanieren? Bestandsaufnahme, Reihenfolge, realistische Kosten und Sanierung aus der Ferne – Raum Heilbronn.',
     title: 'Geerbte Immobilie sanieren – Schritt für Schritt',
@@ -1707,7 +1707,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'altbausanierung-worauf-achten',
-    metaTitle: 'Altbausanierung: Worauf achten? Die Praxis-Tipps | SE Handwerk',
+    metaTitle: 'Altbausanierung: Worauf achten? Die Praxis-Tipps | Tusa Bau',
     metaDescription:
       'Altbausanierung: worauf man wirklich achten sollte – Feuchtigkeit, alte Elektrik, Schadstoffe, tragende Wände, Energie und warum ein Puffer im Altbau Pflicht ist. Raum Heilbronn.',
     title: 'Altbausanierung: Worauf man wirklich achten sollte',
@@ -1796,7 +1796,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'sanieren-vor-dem-winter',
-    metaTitle: 'Sanieren vor dem Winter: Was jetzt zählt | SE Handwerk',
+    metaTitle: 'Sanieren vor dem Winter: Was jetzt zählt | Tusa Bau',
     metaDescription:
       'Sanieren vor dem Winter: Heizung rechtzeitig prüfen, schnelle Wärme-Hebel, ob man im Winter sanieren kann, Trocknung bei Kälte und was man besser aufschiebt. Raum Heilbronn.',
     title: 'Sanieren vor dem Winter: Was jetzt wirklich zählt',
@@ -1875,7 +1875,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'schimmel-sanieren',
-    metaTitle: 'Schimmel sanieren: Ursache finden statt überstreichen | SE Handwerk',
+    metaTitle: 'Schimmel sanieren: Ursache finden statt überstreichen | Tusa Bau',
     metaDescription:
       'Schimmel sanieren im Raum Heilbronn: warum Überstreichen nicht reicht, woher die Feuchtigkeit kommt, wann man selbst ran darf und wann der Fachbetrieb – und wie eine Sanierung wirklich abläuft.',
     title: 'Schimmel sanieren: warum Überstreichen nichts bringt',
@@ -1960,7 +1960,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'keller-abdichten',
-    metaTitle: 'Keller abdichten: Ursachen für Feuchtigkeit & was hilft | SE Handwerk',
+    metaTitle: 'Keller abdichten: Ursachen für Feuchtigkeit & was hilft | Tusa Bau',
     metaDescription:
       'Feuchter Keller im Raum Heilbronn: woher die Nässe kommt, Innen- vs. Außenabdichtung ehrlich verglichen, wie eine Kellerabdichtung abläuft und wann der Fachbetrieb ran muss.',
     title: 'Feuchter Keller: woher die Nässe kommt und was wirklich abdichtet',
@@ -2051,7 +2051,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'wand-verputzen-kosten',
-    metaTitle: 'Wände verputzen: Kosten pro m² und was den Preis bestimmt | SE Handwerk',
+    metaTitle: 'Wände verputzen: Kosten pro m² und was den Preis bestimmt | Tusa Bau',
     metaDescription:
       'Was kostet Wände verputzen pro m²? Innenputz vs. Glätten, die Qualitätsstufen Q1–Q4, Untergrund als Kostentreiber, Neubau vs. Altbau – ehrliche Richtwerte für den Raum Heilbronn.',
     title: 'Wände verputzen: Was es pro m² kostet – und warum',
@@ -2133,7 +2133,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'innentueren-austauschen',
-    metaTitle: 'Innentüren austauschen: Kosten, Ablauf & worauf achten | SE Handwerk',
+    metaTitle: 'Innentüren austauschen: Kosten, Ablauf & worauf achten | Tusa Bau',
     metaDescription:
       'Innentüren austauschen im Raum Heilbronn: nur Türblatt oder komplette Tür, Renovierungszarge, Standardmaße, Kostentreiber und wann sich der Fachbetrieb lohnt – ehrliche Richtwerte.',
     title: 'Innentüren austauschen: Was es kostet und worauf es ankommt',
@@ -2216,7 +2216,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'fenster-tueren-abdichten',
-    metaTitle: 'Fenster & Türen abdichten: Zugluft stoppen | SE Handwerk',
+    metaTitle: 'Fenster & Türen abdichten: Zugluft stoppen | Tusa Bau',
     metaDescription:
       'Zugluft am Fenster oder unter der Tür? So finden Sie undichte Stellen im Raum Heilbronn, welche Dichtungen wirklich helfen, was Selbermachen kann und wann Fenster oder Tür getauscht werden müssen.',
     title: 'Fenster & Türen abdichten: Zugluft stoppen, bevor es kalt wird',
@@ -2335,41 +2335,41 @@ export const seitenSeo: Record<string, SeitenSeo> = {
   home: {
     path: '/',
     // must match index.html so prerendered (keepHead) and client titles agree
-    title: 'Komplettsanierung Heilbronn zum Festpreis | SE Handwerk',
+    title: 'Komplettsanierung Heilbronn zum Festpreis | Tusa Bau',
     description:
       'Ihre Immobilie komplett saniert — zum Festpreis, aus einer Hand. Ein Ansprechpartner koordiniert alle Gewerke bis zur Übergabe. Raum Heilbronn.',
     h1: 'Sanierung aus einer Hand — Raum Heilbronn',
     intro:
-      'SE Handwerk übernimmt Ihre Sanierung im Raum Heilbronn vollständig: von der ersten Begehung bis zur bezugsfertigen Übergabe. Ein Ansprechpartner koordiniert alle Gewerke — mit Festpreis-Angebot und realistischem Taktplan.',
+      'Tusa Bau übernimmt Ihre Sanierung im Raum Heilbronn vollständig: von der ersten Begehung bis zur bezugsfertigen Übergabe. Ein Ansprechpartner koordiniert alle Gewerke — mit Festpreis-Angebot und realistischem Taktplan.',
   },
   'ueber-uns': {
     path: '/ueber-uns',
-    title: 'Über uns – Sanierung aus einer Hand | SE Handwerk Heilbronn',
+    title: 'Über uns – Sanierung aus einer Hand | Tusa Bau Heilbronn',
     description:
-      'SE Handwerk aus dem Raum Heilbronn: Ihr Partner für Sanierung und Renovierung aus einer Hand — ein Ansprechpartner, verbindlicher Festpreis, realistische Termine.',
-    h1: 'Über SE Handwerk',
+      'Tusa Bau aus dem Raum Heilbronn: Ihr Partner für Sanierung und Renovierung aus einer Hand — ein Ansprechpartner, verbindlicher Festpreis, realistische Termine.',
+    h1: 'Über Tusa Bau',
     intro:
       'Wir sind Ihr Partner für Sanierung und Renovierung im Raum Heilbronn — mit einem klaren Versprechen: alle Gewerke aus einer Hand, ein fester Ansprechpartner und ein verbindlicher Festpreis.',
   },
   kontakt: {
     path: '/kontakt',
-    title: 'Kontakt – Sanierung Raum Heilbronn | SE Handwerk',
+    title: 'Kontakt – Sanierung Raum Heilbronn | Tusa Bau',
     description:
-      'Kontakt zu SE Handwerk im Raum Heilbronn: Rufen Sie an oder schreiben Sie uns. Kostenlose Ersteinschätzung — Rückmeldung meist noch am selben Tag.',
+      'Kontakt zu Tusa Bau im Raum Heilbronn: Rufen Sie an oder schreiben Sie uns. Kostenlose Ersteinschätzung — Rückmeldung meist noch am selben Tag.',
     h1: 'Kontakt',
     intro:
       'Erzählen Sie uns kurz von Ihrem Objekt — wir melden uns meist noch am selben Tag mit einer ersten Einschätzung. Kostenlos und unverbindlich, im gesamten Raum Heilbronn.',
   },
   impressum: {
     path: '/impressum',
-    title: 'Impressum – SE Handwerk, Sanierung Raum Heilbronn',
-    description: 'Impressum und Anbieterkennzeichnung von SE Handwerk – Sanierung und Renovierung aus einer Hand im Raum Heilbronn.',
+    title: 'Impressum – Tusa Bau, Sanierung Raum Heilbronn',
+    description: 'Impressum und Anbieterkennzeichnung von Tusa Bau – Sanierung und Renovierung aus einer Hand im Raum Heilbronn.',
     h1: 'Impressum',
   },
   datenschutz: {
     path: '/datenschutz',
-    title: 'Datenschutz – SE Handwerk, Raum Heilbronn',
-    description: 'Datenschutzerklärung von SE Handwerk aus dem Raum Heilbronn — transparente Informationen zum Umgang mit Ihren Daten.',
+    title: 'Datenschutz – Tusa Bau, Raum Heilbronn',
+    description: 'Datenschutzerklärung von Tusa Bau aus dem Raum Heilbronn — transparente Informationen zum Umgang mit Ihren Daten.',
     h1: 'Datenschutz',
   },
 };

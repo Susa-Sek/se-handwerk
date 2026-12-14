@@ -8,7 +8,7 @@ const mono = "'IBM Plex Mono',monospace";
 // activation link to this address — it must be clicked once before mails arrive.
 // Optional later: swap for the hashed endpoint FormSubmit generates
 // (https://formsubmit.co/ajax/<hash>) to keep the address out of the page source.
-const FORMSUBMIT_URL = 'https://formsubmit.co/ajax/kontakt@sehandwerk.de';
+const FORMSUBMIT_URL = 'https://formsubmit.co/ajax/kontakt@tusabau.de';
 
 const labelText: React.CSSProperties = {
   fontFamily: mono,
@@ -67,7 +67,7 @@ export default function ContactForm() {
           'E-Mail': data.email,
           'Objekt / Ort': data.objekt,
           Nachricht: data.nachricht,
-          _subject: 'Neue Anfrage über sehandwerk.de',
+          _subject: 'Neue Anfrage über tusabau.de',
           _template: 'table',
           _captcha: 'false',
         }),
@@ -196,8 +196,8 @@ export default function ContactForm() {
                 +49&nbsp;173&nbsp;4536225
               </a>{' '}
               ·{' '}
-              <a href="mailto:kontakt@sehandwerk.de" style={{ color: 'var(--gold-deep)' }}>
-                kontakt@sehandwerk.de
+              <a href="mailto:kontakt@tusabau.de" style={{ color: 'var(--gold-deep)' }}>
+                kontakt@tusabau.de
               </a>
             </p>
           )}

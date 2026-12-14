@@ -3,7 +3,7 @@ import { LegalHead, LegalSection, legalStyles as s } from '../components/legal';
 import { useSeo } from '../hooks/useSeo';
 import { seitenSeo } from '../content';
 
-// Content ported 1:1 from the live sehandwerk.de Impressum (Angaben gemäß § 5 TMG).
+// Content ported 1:1 from the former sehandwerk.de Impressum (Angaben gemäß § 5 TMG).
 export default function Impressum() {
   useSeo(seitenSeo.impressum);
   return (
@@ -16,7 +16,7 @@ export default function Impressum() {
             <p style={s.p}>
               <strong style={s.strong}>Said &amp; Tuzcuoglu GbR</strong>
               <br />
-              (handelnd unter dem Namen SE Handwerk)
+              (handelnd unter dem Namen Tusa Bau, vormals SE Handwerk)
               <br />
               Sulieman Said &amp; Emre Tuzcuoglu
               <br />
@@ -29,8 +29,8 @@ export default function Impressum() {
           <LegalSection title="Kontakt">
             <p style={s.p}>
               E-Mail:{' '}
-              <a href="mailto:kontakt@sehandwerk.de" style={s.a}>
-                kontakt@sehandwerk.de
+              <a href="mailto:kontakt@tusabau.de" style={s.a}>
+                kontakt@tusabau.de
               </a>
             </p>
           </LegalSection>
@@ -120,7 +120,7 @@ export default function Impressum() {
           </LegalSection>
 
           <Reveal as="p" style={{ ...s.sub, marginTop: 40 }}>
-            SE Handwerk · Raum Heilbronn
+            Tusa Bau · Raum Heilbronn
           </Reveal>
         </div>
       </section>

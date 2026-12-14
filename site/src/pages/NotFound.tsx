@@ -7,8 +7,8 @@ const mono = "'IBM Plex Mono',monospace";
 
 export default function NotFound() {
   useSeo({
-    title: 'Seite nicht gefunden | SE Handwerk',
-    description: 'Diese Seite wurde nicht gefunden – hier geht es zurück zu SE Handwerk.',
+    title: 'Seite nicht gefunden | Tusa Bau',
+    description: 'Diese Seite wurde nicht gefunden – hier geht es zurück zu Tusa Bau.',
     path: '/404',
     noindex: true,
   });

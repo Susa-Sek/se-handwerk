@@ -46,7 +46,7 @@ export default function Footer() {
               />
             </picture>
             <p style={{ fontFamily: mono, fontSize: 12, color: 'rgba(245,242,236,0.45)', lineHeight: 1.9 }}>
-              SE Handwerk
+              Tusa Bau
               <br />
               Raum Heilbronn und Umgebung
             </p>
@@ -143,7 +143,7 @@ export default function Footer() {
             gap: 10,
           }}
         >
-          <span>© 2026 SE HANDWERK — SANIERUNG AUS EINER HAND</span>
+          <span>© 2026 TUSA BAU — SANIERUNG AUS EINER HAND</span>
           <span>RAUM HEILBRONN</span>
         </div>
       </div>

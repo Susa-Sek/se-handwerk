@@ -283,7 +283,7 @@ export function WarumSESection() {
         <div className="g12">
           {/* pinned intro — stays fixed while the reasons scroll past */}
           <div className="c1-5 warum-sticky">
-            <SectionKicker>Warum SE Handwerk</SectionKicker>
+            <SectionKicker>Warum Tusa Bau</SectionKicker>
             <Reveal as="h2" delay={40} style={{ fontSize: 'clamp(32px,4vw,56px)', marginBottom: 26, color: 'var(--t-ink)' }}>
               Verantwortung bis zur Abnahme.
             </Reveal>
@@ -553,7 +553,7 @@ export function KontaktSection() {
                 external
                 top
               />
-              <ContactRow label="E-MAIL" value="kontakt@sehandwerk.de" href="mailto:kontakt@sehandwerk.de" method="email" top />
+              <ContactRow label="E-MAIL" value="kontakt@tusabau.de" href="mailto:kontakt@tusabau.de" method="email" top />
               <div
                 style={{
                   display: 'flex',

@@ -22,7 +22,7 @@ const rows = [
     href: 'https://wa.me/491734536225',
     method: 'whatsapp',
   },
-  { label: 'E-MAIL', value: 'kontakt@sehandwerk.de', href: 'mailto:kontakt@sehandwerk.de', method: 'email' },
+  { label: 'E-MAIL', value: 'kontakt@tusabau.de', href: 'mailto:kontakt@tusabau.de', method: 'email' },
 ];
 
 export default function Kontakt() {
@@ -99,7 +99,7 @@ export default function Kontakt() {
                   EINSATZGEBIET
                 </span>
                 <span style={{ fontFamily: mono, fontSize: 14, color: 'var(--t-sub)', textAlign: 'right' }}>
-                  SE Handwerk
+                  Tusa Bau
                   <br />
                   Raum Heilbronn und Umgebung
                 </span>

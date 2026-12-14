@@ -10,14 +10,14 @@ const container: React.CSSProperties = { maxWidth: 1240, margin: '0 auto', paddi
 
 export default function BlogList() {
   useSeo({
-    title: 'Ratgeber & Blog – Sanierung, Boden & Renovierung | SE Handwerk',
+    title: 'Ratgeber & Blog – Sanierung, Boden & Renovierung | Tusa Bau',
     description:
       'Praxis-Ratgeber rund um Sanierung, Bodenarbeiten und Renovierung im Raum Heilbronn: Kosten, Reihenfolge, Materialvergleiche und ehrliche Tipps vom Handwerksbetrieb.',
     path: '/blog',
     jsonLd: {
       '@context': 'https://schema.org',
       '@type': 'Blog',
-      name: 'SE Handwerk Ratgeber',
+      name: 'Tusa Bau Ratgeber',
       url: SEO_SITE + '/blog',
       blogPost: blogPosts.map((p) => ({ '@type': 'BlogPosting', headline: p.title, url: `${SEO_SITE}/blog/${p.slug}`, datePublished: p.datum })),
     },

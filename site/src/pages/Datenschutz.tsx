@@ -3,7 +3,7 @@ import { LegalHead, LegalSection, legalStyles as s } from '../components/legal';
 import { useSeo } from '../hooks/useSeo';
 import { seitenSeo } from '../content';
 
-// Ported from the live sehandwerk.de Datenschutzerklärung. Two clauses adapted
+// Ported from the live tusabau.de Datenschutzerklärung. Two clauses adapted
 // to the new site's stack: §4 (fonts are self-hosted here, not Google Fonts).
 export default function Datenschutz() {
   useSeo(seitenSeo.datenschutz);
@@ -19,7 +19,7 @@ export default function Datenschutz() {
           <LegalSection title="1. Verantwortlicher">
             <p style={s.p}>Verantwortlich für die Datenverarbeitung auf dieser Website ist:</p>
             <p style={s.p}>
-              <strong style={s.strong}>Said &amp; Tuzcuoglu GbR</strong> (handelnd als SE Handwerk)
+              <strong style={s.strong}>Said &amp; Tuzcuoglu GbR</strong> (handelnd als Tusa Bau)
               <br />
               Sulieman Said &amp; Emre Tuzcuoglu
               <br />
@@ -27,8 +27,8 @@ export default function Datenschutz() {
               <br />
               <br />
               E-Mail:{' '}
-              <a href="mailto:kontakt@sehandwerk.de" style={s.a}>
-                kontakt@sehandwerk.de
+              <a href="mailto:kontakt@tusabau.de" style={s.a}>
+                kontakt@tusabau.de
               </a>
             </p>
           </LegalSection>
@@ -225,8 +225,8 @@ export default function Datenschutz() {
               das Recht, diese Einwilligung jederzeit zu widerrufen. Die Rechtmäßigkeit der aufgrund der
               Einwilligung bis zum Widerruf erfolgten Verarbeitung wird dadurch nicht berührt. Ihren Widerruf
               können Sie per E-Mail an{' '}
-              <a href="mailto:kontakt@sehandwerk.de" style={s.a}>
-                kontakt@sehandwerk.de
+              <a href="mailto:kontakt@tusabau.de" style={s.a}>
+                kontakt@tusabau.de
               </a>{' '}
               richten.
             </p>
@@ -269,7 +269,7 @@ export default function Datenschutz() {
           </LegalSection>
 
           <Reveal as="p" style={{ ...s.sub, marginTop: 40 }}>
-            SE Handwerk · Raum Heilbronn
+            Tusa Bau · Raum Heilbronn
           </Reveal>
         </div>
       </section>

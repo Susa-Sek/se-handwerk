@@ -9,6 +9,7 @@ import Preloader from './components/Preloader';
 import Nav from './components/Nav';
 import Footer from './components/Footer';
 import CookieBanner from './components/CookieBanner';
+import RenameHint from './components/RenameHint';
 import MobileContactBar from './components/MobileContactBar';
 import { useScrollDepth } from './hooks/useScrollDepth';
 import Home from './pages/Home';
@@ -54,6 +55,7 @@ export default function App() {
         <Preloader />
         <Cursor />
         <Nav />
+        <RenameHint />
         <ScrollManager />
         <Routes>
           <Route path="/" element={<Home />} />

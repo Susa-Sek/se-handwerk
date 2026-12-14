@@ -9,7 +9,7 @@ const mono = "'IBM Plex Mono',monospace";
 const bricolage = "'Bricolage Grotesque',sans-serif";
 const container: React.CSSProperties = { maxWidth: 1240, margin: '0 auto', padding: '0 40px' };
 
-const TITLE = 'Sanierungs-Wissen & Lexikon: Fragen und Begriffe erklärt | SE Handwerk';
+const TITLE = 'Sanierungs-Wissen & Lexikon: Fragen und Begriffe erklärt | Tusa Bau';
 const DESC =
   'Wissens-Hub rund um Sanierung und Renovierung: alle häufigen Fragen gebündelt und durchsuchbar, plus ein Lexikon der wichtigsten Begriffe – von Estrich bis Renovierungszarge. Raum Heilbronn.';
 

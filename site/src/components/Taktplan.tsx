@@ -122,7 +122,7 @@ export default function Taktplan() {
                     opacity: orderOpacity,
                   }}
                 >
-                  Mit SE&nbsp;Handwerk.
+                  Mit Tusa&nbsp;Bau.
                 </h2>
               </div>
             </div>

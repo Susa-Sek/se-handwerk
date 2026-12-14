@@ -15,7 +15,7 @@ export default function BlogArticle() {
   const path = `/blog/${post?.slug ?? ''}`;
 
   useSeo({
-    title: post?.metaTitle ?? 'Ratgeber | SE Handwerk',
+    title: post?.metaTitle ?? 'Ratgeber | Tusa Bau',
     description: post?.metaDescription ?? '',
     path,
     jsonLd: post
@@ -28,8 +28,8 @@ export default function BlogArticle() {
             datePublished: post.datum,
             dateModified: post.datum,
             url: SEO_SITE + path,
-            author: { '@type': 'Organization', name: 'SE Handwerk' },
-            publisher: { '@type': 'Organization', name: 'SE Handwerk', url: SEO_SITE },
+            author: { '@type': 'Organization', name: 'Tusa Bau' },
+            publisher: { '@type': 'Organization', name: 'Tusa Bau', url: SEO_SITE },
             mainEntityOfPage: SEO_SITE + path,
           },
           {

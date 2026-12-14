@@ -49,14 +49,14 @@ export default function Nav() {
         <Link
           to="/"
           onClick={go('#top')}
-          aria-label="SE Handwerk — Startseite"
+          aria-label="Tusa Bau — Startseite"
           style={{ display: 'flex', alignItems: 'center', gap: 14, color: '#F5F2EC' }}
         >
           <picture>
             <source srcSet="/images/logo-white.webp" type="image/webp" />
             <img
               src="/images/logo-white.png"
-              alt="SE Handwerk – Startseite"
+              alt="Tusa Bau – Startseite"
               width={480}
               height={120}
               style={{ height: 30, width: 'auto', display: 'block' }}

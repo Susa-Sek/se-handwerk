@@ -4,7 +4,7 @@ import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { ablauf, bewertung, blogPosts, blogThemen, einsatzOrte, leistungen, leistungenDetail, leistungFaqGemeinsam, glossar, alleWissensFragen, regionen, seitenSeo, vorteile, zielgruppen } from './src/content.js'
 
-const SITE = 'https://www.sehandwerk.de'
+const SITE = 'https://tusabau.de'
 const esc = (s: string) =>
   s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 
@@ -94,11 +94,11 @@ function prerenderSeo(): Plugin {
           '@context': 'https://schema.org',
           '@type': 'GeneralContractor',
           '@id': `${SITE}/#business`,
-          name: 'SE Handwerk',
+          name: 'Tusa Bau',
           url: SITE,
           image: `${SITE}/images/nachher.jpg`,
           logo: `${SITE}/images/logo-dark.png`,
-          email: 'kontakt@sehandwerk.de',
+          email: 'kontakt@tusabau.de',
           telephone: '+49 173 4536225',
           priceRange: '€€',
           sameAs: ['https://share.google/xLpYn2YDSn6kpWKDj'],
@@ -121,7 +121,7 @@ function prerenderSeo(): Plugin {
           },
           description: home.description,
         },
-        { '@context': 'https://schema.org', '@type': 'WebSite', name: 'SE Handwerk', url: SITE, publisher: { '@id': `${SITE}/#business` }, author: { '@id': `${SITE}/#business` } },
+        { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Tusa Bau', url: SITE, publisher: { '@id': `${SITE}/#business` }, author: { '@id': `${SITE}/#business` } },
         {
           '@context': 'https://schema.org',
           '@type': 'FAQPage',
@@ -152,7 +152,7 @@ ${il('/leistungen/wand-decke', 'Wände & Decken', 'Maler- und Trockenbauarbeiten
 ${il('/leistungen/bad-sanitaer', 'Bad & Sanitär', 'Badsanierung im Raum Heilbronn')} ·
 ${il('/leistungen/einzelgewerke', 'Einzelgewerke', 'Einzelne Gewerke beauftragen')} ·
 ${il('/blog', 'Ratgeber', 'Ratgeber rund um Sanierung')} ·
-${il('/ueber-uns', 'Über uns', 'Über SE Handwerk')} ·
+${il('/ueber-uns', 'Über uns', 'Über Tusa Bau')} ·
 ${il('/kontakt', 'Kontakt', 'Kontakt aufnehmen')}
 </nav>
 <img src="/images/nachher.jpg" alt="Frisch sanierter, heller Wohnraum nach der Übergabe im Raum Heilbronn" width="1200" height="800" />
@@ -166,18 +166,18 @@ ${il('/kontakt', 'Kontakt', 'Kontakt aufnehmen')}
 <figure><img src="/images/leistung-bad.jpg" alt="Frisch saniertes Bad mit großformatigen Fliesen und bodengleicher Dusche" width="800" height="600" /><figcaption>Bäder machen wir komplett neu — von den Fliesen bis zur bodengleichen Dusche.</figcaption></figure>
 <h2>Wie ein Auftrag abläuft</h2>
 <ol>${ablaufProsa}</ol>
-<blockquote>Wir versprechen kein festes Datum, das am Ende keiner halten kann. Wir versprechen, dass Sie als Erste erfahren, wenn sich etwas verschiebt.<cite>SE Handwerk</cite></blockquote>
+<blockquote>Wir versprechen kein festes Datum, das am Ende keiner halten kann. Wir versprechen, dass Sie als Erste erfahren, wenn sich etwas verschiebt.<cite>Tusa Bau</cite></blockquote>
 <h2>Häufige Fragen</h2>
 ${homeFaq.map((f) => `<h3>${esc(f.frage)}</h3><p>${esc(f.antwort)}</p>`).join('')}
 </article>
 <aside aria-label="Einsatzgebiet und Ratgeber">
 <h2>Wo wir arbeiten</h2>
-<p>Wir sind im Raum Heilbronn unterwegs — in ${regionen.map(esc).join(', ')} und im Umland dazwischen. Erzählen Sie uns kurz von Ihrem Objekt: ${il('/kontakt', 'Kontakt aufnehmen', 'Kontakt zu SE Handwerk')} oder mehr ${il('/ueber-uns', 'über uns', 'Über SE Handwerk')} lesen.</p>
+<p>Wir sind im Raum Heilbronn unterwegs — in ${regionen.map(esc).join(', ')} und im Umland dazwischen. Erzählen Sie uns kurz von Ihrem Objekt: ${il('/kontakt', 'Kontakt aufnehmen', 'Kontakt zu Tusa Bau')} oder mehr ${il('/ueber-uns', 'über uns', 'Über Tusa Bau')} lesen.</p>
 <h3>Ratgeber</h3>
 <p>Was kostet was, wie lange dauert es, worauf sollten Sie achten? Das schreiben wir ehrlich auf: ${ratgeberLinks} — oder ${il('/blog', 'alle Artikel ansehen', 'Alle Ratgeber-Artikel')}.</p>
 </aside>
 <footer role="contentinfo">
-<p>SE Handwerk — Sanierung und Renovierung im Raum Heilbronn. Inhaltlich verantwortet vom Team von SE Handwerk. ${il('/kontakt', 'Kontakt', 'Kontakt aufnehmen')} · ${il('/impressum', 'Impressum', 'Impressum')} · Regionale Handwerksinfos: <a href="https://www.hwk-heilbronn.de/" title="Handwerkskammer Heilbronn-Franken" rel="noopener nofollow">Handwerkskammer Heilbronn-Franken</a>. <a href="https://share.google/xLpYn2YDSn6kpWKDj" title="SE Handwerk auf Google bewerten" rel="noopener nofollow">Auf Google bewerten</a>.</p>
+<p>Tusa Bau — Sanierung und Renovierung im Raum Heilbronn. Inhaltlich verantwortet vom Team von Tusa Bau. ${il('/kontakt', 'Kontakt', 'Kontakt aufnehmen')} · ${il('/impressum', 'Impressum', 'Impressum')} · Regionale Handwerksinfos: <a href="https://www.hwk-heilbronn.de/" title="Handwerkskammer Heilbronn-Franken" rel="noopener nofollow">Handwerkskammer Heilbronn-Franken</a>. <a href="https://share.google/xLpYn2YDSn6kpWKDj" title="Tusa Bau auf Google bewerten" rel="noopener nofollow">Auf Google bewerten</a>.</p>
 </footer>
 </main>`
       write('/', render(shell, { title: home.title, description: home.description, url: SITE + '/', body: homeBody, jsonLd: homeJsonLd, keepHead: true }))
@@ -189,7 +189,7 @@ ${homeFaq.map((f) => `<h3>${esc(f.frage)}</h3><p>${esc(f.antwort)}</p>`).join(''
         'ueber-uns':
           `<img src="/images/nachher.jpg" alt="Frisch saniertes, bezugsfertiges Zimmer im Raum Heilbronn" width="1200" height="800" />`
           + `<article>`
-          + `<p>SE Handwerk saniert und renoviert im Raum Heilbronn — vom einzelnen Gewerk bis zur kompletten Wohnung. Der Kern ist simpel: Sie haben <em>einen</em> Ansprechpartner statt fünf, von der ersten Begehung bis zur bezugsfertigen Übergabe. Wir koordinieren die Gewerke, halten den Ablauf zusammen und nennen den Preis vor Baubeginn.</p>`
+          + `<p>Tusa Bau saniert und renoviert im Raum Heilbronn — vom einzelnen Gewerk bis zur kompletten Wohnung. Der Kern ist simpel: Sie haben <em>einen</em> Ansprechpartner statt fünf, von der ersten Begehung bis zur bezugsfertigen Übergabe. Wir koordinieren die Gewerke, halten den Ablauf zusammen und nennen den Preis vor Baubeginn.</p>`
           + `<h2>Wofür wir stehen</h2><p>${vorteile.map((v) => `${esc(v.desc)}`).join(' ')}</p>`
           + `<h2>Für wen wir arbeiten</h2><p>${zielgruppen.map((z) => `${esc(z.desc)}`).join(' ')}</p>`
           + ablaufBlock
@@ -198,7 +198,7 @@ ${homeFaq.map((f) => `<h3>${esc(f.frage)}</h3><p>${esc(f.antwort)}</p>`).join(''
         kontakt:
           `<img src="/images/leistung-komplett.jpg" alt="Heller, frisch sanierter Wohnraum im Raum Heilbronn" width="1200" height="800" />`
           + `<article>`
-          + `<p>Sie erreichen uns telefonisch oder per E-Mail an kontakt@sehandwerk.de. Schildern Sie uns kurz Ihr Vorhaben — je konkreter, desto genauer die erste Einschätzung. Wir melden uns meist noch am selben Tag zurück.</p>`
+          + `<p>Sie erreichen uns telefonisch oder per E-Mail an kontakt@tusabau.de. Schildern Sie uns kurz Ihr Vorhaben — je konkreter, desto genauer die erste Einschätzung. Wir melden uns meist noch am selben Tag zurück.</p>`
           + ablaufBlock
           + `<h2>Häufige Fragen</h2>${leistungenDetail[0].faq.map((f) => `<h3>${esc(f.frage)}</h3><p>${esc(f.antwort)}</p>`).join('')}`
           + `<p>Einsatzgebiet: ${regionen.map(esc).join(', ')} und Umgebung.</p>`
@@ -213,7 +213,7 @@ ${homeFaq.map((f) => `<h3>${esc(f.frage)}</h3><p>${esc(f.antwort)}</p>`).join(''
 <header role="banner"><h1>${esc(s.h1 ?? s.title)}</h1>
 ${s.intro ? `<p>${esc(s.intro)}</p>` : ''}</header>
 ${standardExtra[key] ?? ''}
-<footer role="contentinfo"><p>${il('/#leistungen', 'Leistungen', 'Unsere Leistungen')} · ${il('/#kontakt', 'Kontakt aufnehmen', 'Kontakt zu SE Handwerk')} · ${il('/', 'Startseite', 'Zur Startseite')}</p></footer>
+<footer role="contentinfo"><p>${il('/#leistungen', 'Leistungen', 'Unsere Leistungen')} · ${il('/#kontakt', 'Kontakt aufnehmen', 'Kontakt zu Tusa Bau')} · ${il('/', 'Startseite', 'Zur Startseite')}</p></footer>
 </main>`
         write(s.path, render(shell, { title: s.title, description: s.description, url, body }))
       }
@@ -221,7 +221,7 @@ ${standardExtra[key] ?? ''}
       // ── Wissens-Hub /wissen (Fragen gebündelt + Lexikon) ──────────────────
       {
         const url = SITE + '/wissen'
-        const wTitle = 'Sanierungs-Wissen & Lexikon: Fragen und Begriffe erklärt | SE Handwerk'
+        const wTitle = 'Sanierungs-Wissen & Lexikon: Fragen und Begriffe erklärt | Tusa Bau'
         const wDesc = 'Wissens-Hub rund um Sanierung und Renovierung: alle häufigen Fragen gebündelt und durchsuchbar, plus ein Lexikon der wichtigsten Begriffe – von Estrich bis Renovierungszarge. Raum Heilbronn.'
         const fragen = alleWissensFragen()
         const gruppen: string[] = []
@@ -254,7 +254,7 @@ ${standardExtra[key] ?? ''}
 <p>Alle häufigen Fragen an einem Ort — plus ein Lexikon der Begriffe, über die auf jeder Baustelle geredet wird. Raum Heilbronn.</p></header>
 ${faqHtml}
 ${glossarHtml}
-<footer role="contentinfo"><p>${il('/blog', 'Ratgeber', 'Alle Ratgeber-Artikel')} · ${il('/#kontakt', 'Kontakt aufnehmen', 'Kontakt zu SE Handwerk')} · ${il('/', 'Startseite', 'Zur Startseite')}</p></footer>
+<footer role="contentinfo"><p>${il('/blog', 'Ratgeber', 'Alle Ratgeber-Artikel')} · ${il('/#kontakt', 'Kontakt aufnehmen', 'Kontakt zu Tusa Bau')} · ${il('/', 'Startseite', 'Zur Startseite')}</p></footer>
 </main>`
         write('/wissen', render(shell, { title: wTitle, description: wDesc, url, body, jsonLd }))
       }
@@ -272,7 +272,7 @@ ${glossarHtml}
             description: l.metaDescription,
             url,
             areaServed: einsatzOrte.map((r) => ({ '@type': 'City', name: r })),
-            provider: { '@type': 'GeneralContractor', '@id': `${SITE}/#business`, name: 'SE Handwerk', url: SITE, areaServed: 'Raum Heilbronn', telephone: '+49 173 4536225' },
+            provider: { '@type': 'GeneralContractor', '@id': `${SITE}/#business`, name: 'Tusa Bau', url: SITE, areaServed: 'Raum Heilbronn', telephone: '+49 173 4536225' },
           },
           {
             '@context': 'https://schema.org',
@@ -292,7 +292,7 @@ ${glossarHtml}
             '@context': 'https://schema.org',
             '@type': 'HowTo',
             name: `So läuft Ihre ${l.keyword} im Raum Heilbronn`,
-            description: `Ablauf einer ${l.keyword} bei SE Handwerk – von der Aufnahme vor Ort bis zur Übergabe.`,
+            description: `Ablauf einer ${l.keyword} bei Tusa Bau – von der Aufnahme vor Ort bis zur Übergabe.`,
             step: ablauf.map((s, i) => ({ '@type': 'HowToStep', position: i + 1, name: s.title, text: s.desc })),
           },
         ]
@@ -307,7 +307,7 @@ ${glossarHtml}
 <p>${esc(l.intro)}</p>
 <p><a href="/#kontakt">Kostenloses Festpreis-Angebot</a> · <a href="/#leistungen">Alle Leistungen</a></p>
 <p>Einsatzgebiet: ${regionen.map(esc).join(', ')}</p>
-<section><h2>Auf einen Blick</h2><p>SE Handwerk übernimmt ${esc(l.keyword)} im Raum Heilbronn — alles aus einer Hand, ein Ansprechpartner, verbindlicher Festpreis, Rückmeldung innerhalb von 24 Stunden.</p><ul><li>Leistung: ${esc(l.keyword)}</li><li>Einsatzgebiet: Raum Heilbronn und Umgebung</li><li>Preis: verbindlicher Festpreis vor Baubeginn</li><li>Ansprechpartner: einer, von der Begehung bis zur Übergabe</li><li>Rückmeldung: innerhalb von 24 Stunden</li></ul></section>
+<section><h2>Auf einen Blick</h2><p>Tusa Bau übernimmt ${esc(l.keyword)} im Raum Heilbronn — alles aus einer Hand, ein Ansprechpartner, verbindlicher Festpreis, Rückmeldung innerhalb von 24 Stunden.</p><ul><li>Leistung: ${esc(l.keyword)}</li><li>Einsatzgebiet: Raum Heilbronn und Umgebung</li><li>Preis: verbindlicher Festpreis vor Baubeginn</li><li>Ansprechpartner: einer, von der Begehung bis zur Übergabe</li><li>Rückmeldung: innerhalb von 24 Stunden</li></ul></section>
 <section><h2>${esc(l.keyword)} im Raum Heilbronn — was wir übernehmen.</h2><ul>${l.umfang.map((u) => `<li><h3>${esc(u.titel)}</h3><p>${esc(u.text)}</p></li>`).join('')}</ul></section>
 <section><h2>So läuft Ihr Projekt.</h2><ol>${ablauf.map((s) => `<li><h3>${esc(s.title)}</h3><p>${esc(s.desc)}</p></li>`).join('')}</ol></section>
 <section><h2>${esc(l.keyword)}: Fragen &amp; Antworten</h2><dl>${[...l.faq, ...leistungFaqGemeinsam].map((f) => `<dt>${esc(f.frage)}</dt><dd>${esc(f.antwort)}</dd>`).join('')}</dl></section>
@@ -327,11 +327,11 @@ ${glossarHtml}
 ${blogGruppen.map((g) => `<section id="${g.t.key}"><h2><a href="/leistungen/${g.t.key}">${esc(g.t.title)}</a></h2><p>${esc(g.t.blurb)}</p><ul>${g.posts.map((p) => `<li><a href="/blog/${p.slug}"><img src="/images/${p.bild}" alt="${esc(p.bildAlt)}" width="480" height="300" loading="lazy" /><br />${esc(p.title)}</a> — ${esc(p.excerpt)}</li>`).join('')}</ul></section>`).join('')}
 </main>`
       write('/blog', render(shell, {
-        title: 'Ratgeber & Blog – Sanierung, Boden & Renovierung | SE Handwerk',
+        title: 'Ratgeber & Blog – Sanierung, Boden & Renovierung | Tusa Bau',
         description: 'Praxis-Ratgeber rund um Sanierung, Bodenarbeiten und Renovierung im Raum Heilbronn: Kosten, Reihenfolge, Materialvergleiche und ehrliche Tipps vom Handwerksbetrieb.',
         url: SITE + '/blog',
         body: blogBody,
-        jsonLd: { '@context': 'https://schema.org', '@type': 'Blog', name: 'SE Handwerk Ratgeber', url: SITE + '/blog', blogPost: blogPosts.map((p) => ({ '@type': 'BlogPosting', headline: p.title, url: `${SITE}/blog/${p.slug}`, datePublished: p.datum })) },
+        jsonLd: { '@context': 'https://schema.org', '@type': 'Blog', name: 'Tusa Bau Ratgeber', url: SITE + '/blog', blogPost: blogPosts.map((p) => ({ '@type': 'BlogPosting', headline: p.title, url: `${SITE}/blog/${p.slug}`, datePublished: p.datum })) },
       }))
 
       // ── Blog-Artikel ──────────────────────────────────────────────────────
@@ -348,10 +348,10 @@ ${blogGruppen.map((g) => `<section id="${g.t.key}"><h2><a href="/leistungen/${g.
             dateModified: p.datum,
             url,
             image: `${SITE}/images/${p.bild}`,
-            author: { '@type': 'Organization', name: 'SE Handwerk', url: SITE },
+            author: { '@type': 'Organization', name: 'Tusa Bau', url: SITE },
             publisher: {
               '@type': 'Organization',
-              name: 'SE Handwerk',
+              name: 'Tusa Bau',
               url: SITE,
               logo: { '@type': 'ImageObject', url: `${SITE}/images/logo-dark.png` },
             },
@@ -403,7 +403,7 @@ ${(() => {
 <p>Diese Seite gibt es nicht (mehr). Vielleicht hilft einer dieser Wege weiter:</p></header>
 <nav role="navigation" aria-label="Weiter"><a href="/">Zur Startseite</a> · <a href="/#leistungen">Leistungen</a> · <a href="/blog">Ratgeber</a> · <a href="/kontakt">Kontakt</a></nav>
 </main>`
-      const nfHtml = render(shell, { title: 'Seite nicht gefunden | SE Handwerk', description: 'Diese Seite wurde nicht gefunden – hier geht es zurück zu SE Handwerk.', url: SITE + '/404', body: nfBody })
+      const nfHtml = render(shell, { title: 'Seite nicht gefunden | Tusa Bau', description: 'Diese Seite wurde nicht gefunden – hier geht es zurück zu Tusa Bau.', url: SITE + '/404', body: nfBody })
         .replace('content="index,follow"', 'content="noindex,follow"')
       writeFileSync(resolve(outDir, '404.html'), nfHtml)
 
